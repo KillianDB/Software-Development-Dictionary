@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "Dicionário Técnico",
+  "builds": [
+    {
+      "src": "dicionario-dev.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/dicionario-dev.html"
+    }
+  ]
+}
