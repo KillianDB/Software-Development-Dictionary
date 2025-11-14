@@ -130,45 +130,50 @@
             gap: 8px;
             align-items: center;
         }
+
+        .lang-btn {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.15);
+            color: white;
+            padding: 6px 10px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .lang-btn.active {
+            background: var(--secondary-color);
+            color: white;
+            border: none;
+        }
+
+        /* Clear button: fully transparent, no border, centered icon */
         .clear-btn {
             position: absolute;
-            /* aumentar espaçamento entre o botão e a borda direita do input */
-            right: 96px;
+            right: 96px; /* espaço entre o botão e a borda direita do input */
             top: 50%;
             transform: translateY(-50%);
             width: 32px;
             height: 32px;
-            border: none;
-            background: transparent;
+            border: none !important;
+            background: transparent !important;
             cursor: pointer;
             display: none;
             padding: 0;
             outline: none;
             box-shadow: none;
             -webkit-appearance: none;
-            /* centralizar ícone dentro do botão */
             display: inline-flex;
             align-items: center;
             justify-content: center;
         }
-        .clear-btn svg {
-            width: 18px;
-            height: 18px;
-            display: block;
-        }
+        .clear-btn svg { width: 18px; height: 18px; display: block; }
         .clear-btn:hover,
         .clear-btn:focus {
-            background: transparent;
+            background: transparent !important;
             outline: none;
             box-shadow: none;
-        }
-        /* Garantir que no hover/focus não apareça background */
-        .clear-btn:hover,
-        .clear-btn:focus {
-            background: transparent;
-            background-color: transparent;
-            outline: none;
-            box-shadow: none;
+            border: none !important;
         }
         
         .filters-container {
