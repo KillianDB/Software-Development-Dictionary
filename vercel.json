@@ -1,16 +1,12 @@
 {
   "version": 2,
-  "name": "Dicionário Técnico",
-  "builds": [
-    {
-      "src": "dicionario-dev.html",
-      "use": "@vercel/static"
-    }
-  ],
+  "name": "Roadmap de Estudo",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "/dicionario-dev.html"
+      "dest": "/index.html"
     }
   ]
 }
